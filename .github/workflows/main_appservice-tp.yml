@@ -28,4 +28,4 @@ jobs:
         with:
           app-name: 'appservice-tp'
           slot-name: 'Production'
-          package: 'Kaouther2.war'
+          package: 'Kaouther.war'
