@@ -28,4 +28,4 @@ jobs:
         with:
           app-name: 'appservice-tp'
           slot-name: 'Production'
-          package: 'chemin/vers/ton-app.war'
+          package: 'Kaouther2.war'
